@@ -1,0 +1,14 @@
+{
+  "name": "sloppack-example-react",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./"
+  },
+  "dependencies": {
+    "vite": "8.4.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
