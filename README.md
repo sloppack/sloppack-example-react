@@ -1,5 +1,7 @@
 # Demo · Pressed Flowers
 
+[![Download on sloppack](https://sloppack.github.io/badge.svg)](https://sloppack.github.io/apps/sloppack/sloppack-example-react/)
+
 An herbarium of elliptical petals. A small interactive react example in the [sloppack](https://sloppack.github.io/) art series.
 
 [Open the artwork](https://sloppack.github.io/sloppack-example-react/) · Move **Bloom** and save a standalone SVG print.
