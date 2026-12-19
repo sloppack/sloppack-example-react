@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pressed Flowers
+Comment=Interactive React art demo from sloppack
+Exec=io.github.sloppack.DemoReact
+Icon=io.github.sloppack.DemoReact
+Categories=Graphics;
+Terminal=false
