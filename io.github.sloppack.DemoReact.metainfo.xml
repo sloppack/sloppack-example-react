@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="web-application">
+  <id>io.github.sloppack.DemoReact</id>
+  <name>Demo · Pressed Flowers</name>
+  <metadata_license>CC0-1.0</metadata_license>
+  <developer id="io.github.sloppack"><name>sloppack</name></developer>
+  <summary>React · A flower of elliptical petals</summary>
+  <summary xml:lang="de">React · Eine Blume aus elliptischen Blütenblättern</summary>
+  <summary xml:lang="es">React · Una flor de pétalos elípticos</summary>
+  <summary xml:lang="fr">React · Une fleur aux pétales elliptiques</summary>
+  <description>
+    <p>Explore this React demo in your browser. Adjust the slider to change the composition, then save your own SVG print.</p>
+    <p xml:lang="de">Öffne diese Demo mit React im Browser. Verändere die Komposition mit dem Schieberegler und speichere dein Bild als SVG.</p>
+    <p xml:lang="es">Abre esta demo de React en tu navegador. Modifica la composición con el control deslizante y guarda tu obra en SVG.</p>
+    <p xml:lang="fr">Ouvrez cette démo React dans votre navigateur. Modifiez la composition avec le curseur et enregistrez votre création au format SVG.</p>
+  </description>
+  <launchable type="url">https://sloppack.github.io/sloppack-example-react/</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Pressed Flowers · React</caption>
+      <image type="source">https://raw.githubusercontent.com/sloppack/sloppack-example-react/694b0b705ce01dfd2e369141b549d24fd493e53e/preview.png</image>
+    </screenshot>
+  </screenshots>
+</component>

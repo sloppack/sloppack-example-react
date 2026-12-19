@@ -1,4 +1,4 @@
-# Pressed Flowers
+# Demo · Pressed Flowers
 
 An herbarium of elliptical petals. A small interactive react example in the [sloppack](https://sloppack.github.io/) art series.
 
